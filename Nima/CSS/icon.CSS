@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box{
+    width:500px;
+    margin:80px auto;
+    padding:30px;
+    background:#a38c6e;
+    border-radius:12px;
+    box-shadow:0 0 12px rgba(0,0,0,.3);
+    text-align: center;
+    list-style: none;
+}
+.img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+}
+.name{
+    font-family: khmer os saimreap;
+    margin: auto;
+    text-align: center;
+}
+.th{
+     font-family: khmer os saimreap;
+     text-align: center;
+}
+.email{
+    font-family: khmer os saimreap;
+     /* text-align: center; */
+}

@@ -1,0 +1,40 @@
+.Nima{
+     width: 70%;
+   margin: auto;
+   margin-top: 20px;
+   display: flex;
+   gap: 30px;
+   flex-wrap: wrap;
+}
+.card{
+    padding-bottom: 5px;
+    box-shadow: 0 0 5px gray;
+    width: 30%;
+}
+.Nima .card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card img:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.cart h3{
+    text-align: center;
+    margin-top: 10px;
+    padding: 0 10px;
+    font-family: khmer os muol light;
+}
+.container-img .paragraph{
+    text-align: justify;
+    line-height: 1.6;
+    padding: 4px 8px;
+}
+.footer{
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin: 10px 0;
+}
